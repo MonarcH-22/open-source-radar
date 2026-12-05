@@ -1574,10 +1574,7 @@ def _write_beginner_page(
         re.IGNORECASE,
     )
 
-    docs_count = sum(
-        any(docs_pattern.search(label) for label in issue.get("labels", []))
-        for issue in items
-    )
+    docs_count = sum(any(docs_pattern.search(label) for label in issue.get("labels", [])) for issue in items)
 
     docs_live = (
         f"{SITE_URL}?{urllib.parse.urlencode({**live_params, 'signal': 'docs'})}"

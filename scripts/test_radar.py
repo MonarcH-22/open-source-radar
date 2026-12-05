@@ -3364,13 +3364,7 @@ class BeginnerAgeHintTests(unittest.TestCase):
                 self.GENERATED_AT,
             )
 
-            page = (
-                Path(tmp)
-                / "site"
-                / "beginner"
-                / "python"
-                / "index.html"
-            ).read_text(encoding="utf-8")
+            page = (Path(tmp) / "site" / "beginner" / "python" / "index.html").read_text(encoding="utf-8")
 
         self.assertIn("1 documentation issues", page)
         self.assertIn("language=python&amp;signal=docs", page)
