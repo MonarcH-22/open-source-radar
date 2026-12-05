@@ -1569,6 +1569,21 @@ def _write_beginner_page(
     url = f"{SITE_URL}{rel}"
     # None when the live site has no filter for this page (GSoC), so we don't link to "these".
     live = f"{SITE_URL}?{urllib.parse.urlencode(live_params)}" if live_params else None
+    docs_pattern = re.compile(
+        r"(^|[\/:\s-])docs?(umentation)?($|[\/:\s-])",
+        re.IGNORECASE,
+    )
+
+    docs_count = sum(
+        any(docs_pattern.search(label) for label in issue.get("labels", []))
+        for issue in items
+    )
+
+    docs_live = (
+        f"{SITE_URL}?{urllib.parse.urlencode({**live_params, 'signal': 'docs'})}"
+        if docs_count and live_params
+        else None
+    )
     name = html.escape(label)
     title = f"Beginner {name} issues for your first open source contribution"
     issue_word = "issue" if len(items) == 1 else "issues"
@@ -1693,6 +1708,11 @@ def _write_beginner_page(
         ),
         "      <p>"
         + (f'<a href="{html.escape(live, quote=True)}">Filter these on the live site</a> · ' if live else "")
+        + (
+            f'<a href="{html.escape(docs_live, quote=True)}">{docs_count} documentation issues</a> · '
+            if docs_live
+            else ""
+        )
         + (f'<a href="{up}feeds/{feed}">RSS feed</a> · ' if feed else "")
         + '<a href="https://github.com/TanbirRamim/open-source-radar/tree/main/guide">'
         "First contribution guide</a>"

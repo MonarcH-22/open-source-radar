@@ -3342,6 +3342,40 @@ class BeginnerAgeHintTests(unittest.TestCase):
             self.assertIn('id="age-hint"', html_text, label)
             self.assertEqual(self.first_time_in_main(html_text), self.GENERATED_AT, label)
 
+    def test_documentation_issues_link(self):
+        issues = [
+            {
+                "repo": "a/b",
+                "level": "beginner",
+                "created": "2026-11-20",
+                "title": "Improve docs",
+                "url": "https://github.com/a/b/issues/1",
+                "labels": ["documentation"],
+            }
+        ]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(radar, "ROOT", Path(tmp)):
+                radar._write_beginner_page(
+                    "beginner/python/",
+                    "Python",
+                    issues,
+                    {"language": "python"},
+                    None,
+                    self.GENERATED_AT,
+                )
+
+                page = (
+                    Path(tmp)
+                    / "site"
+                    / "beginner"
+                    / "python"
+                    / "index.html"
+                ).read_text(encoding="utf-8")
+
+        self.assertIn("1 documentation issues", page)
+        self.assertIn("signal=docs", page)
+
 
 class BeginnerHubTests(unittest.TestCase):
     def test_empty_beginner_page_is_not_written(self):
