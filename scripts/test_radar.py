@@ -3354,27 +3354,26 @@ class BeginnerAgeHintTests(unittest.TestCase):
             }
         ]
 
-        with tempfile.TemporaryDirectory() as tmp:
-            with patch.object(radar, "ROOT", Path(tmp)):
-                radar._write_beginner_page(
-                    "beginner/python/",
-                    "Python",
-                    issues,
-                    {"language": "python"},
-                    None,
-                    self.GENERATED_AT,
-                )
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar._write_beginner_page(
+                "beginner/python/",
+                "Python",
+                issues,
+                {"language": "python"},
+                None,
+                self.GENERATED_AT,
+            )
 
-                page = (
-                    Path(tmp)
-                    / "site"
-                    / "beginner"
-                    / "python"
-                    / "index.html"
-                ).read_text(encoding="utf-8")
+            page = (
+                Path(tmp)
+                / "site"
+                / "beginner"
+                / "python"
+                / "index.html"
+            ).read_text(encoding="utf-8")
 
         self.assertIn("1 documentation issues", page)
-        self.assertIn("signal=docs", page)
+        self.assertIn("language=python&amp;signal=docs", page)
 
 
 class BeginnerHubTests(unittest.TestCase):
