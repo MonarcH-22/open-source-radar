@@ -1,10 +1,10 @@
 # C issues
 
-**168** open issues (30 labeled for beginners) across **54** active C projects.
+**167** open issues (30 labeled for beginners) across **55** active C projects.
 
 [C quickstart](../../languages/c.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/c.xml)
 
-> Updated automatically on **2026-12-05 15:08 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-06 00:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,6 +14,7 @@
 | --- | --- | ---: | --- | --- | --- |
 | [spurious 'X509_PUBKEY_get0()' decode error on 'X509_REQ_dup' with null provider](https://github.com/openssl/openssl/issues/20187) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-05 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Config file (inc. secret keys) must be readable by unprivileged users after upgrade to 2.7](https://github.com/OpenVPN/openvpn/issues/1179) 💬 5 | [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) | 14.9k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/OpenVPN/openvpn/blob/HEAD/CONTRIBUTING.rst) |
+| [Blur for transparency](https://github.com/pwmt/zathura/issues/744) 💬 5 | [pwmt/zathura](https://github.com/pwmt/zathura) | 3.4k | 🟡 help wanted | 2026-12-05 |  |
 | [EC_GROUP_set_generator() accepts singular curves — no discriminant validation](https://github.com/openssl/openssl/issues/31553) 💬 2 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [asn1_item_print_ctx treats (Z)LONG like a pointer rather than implicitly embedded](https://github.com/openssl/openssl/issues/27823) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-04 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Windows x64: upper halves of ymm6-ymm15 are zeroed when the app passes through the dispatcher](https://github.com/DynamoRIO/dynamorio/issues/8256) 💬 1 | [DynamoRIO/dynamorio](https://github.com/DynamoRIO/dynamorio) | 3.2k | 🟡 help wanted | 2026-12-04 | ✍️ CLA · [📘 guide](https://github.com/DynamoRIO/dynamorio/blob/HEAD/CONTRIBUTING.md) |
@@ -31,8 +32,6 @@
 | [Deprecate EVP_BytesToKey()](https://github.com/openssl/openssl/issues/27618) 💬 11 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [OpenSSL 3.4.1 is crashing at startup under WOA (Windows on ARM - arm64 Windows)](https://github.com/openssl/openssl/issues/27724) 💬 5 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [Create externally loadable provider for PQC algorithms](https://github.com/openssl/openssl/issues/26649) 💬 10 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [LNK2019: unresolved external symbol __dtoul3_legacy](https://github.com/openssl/openssl/issues/27701) 💬 7 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
-| [Bug in "crypto/cversion.c"?](https://github.com/openssl/openssl/issues/28330) 💬 4 | [openssl/openssl](https://github.com/openssl/openssl) | 31.6k | 🟡 help wanted | 2026-12-02 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/openssl/openssl/blob/HEAD/CONTRIBUTING.md) |
 | [pkcs11 id assertion with '--management-hold'](https://github.com/OpenVPN/openvpn/issues/1166) 💬 3 | [OpenVPN/openvpn](https://github.com/OpenVPN/openvpn) | 14.9k | 🟡 help wanted | 2026-12-02 | [📘 guide](https://github.com/OpenVPN/openvpn/blob/HEAD/CONTRIBUTING.rst) |
 | [Unify environment variable handling](https://github.com/AFLplusplus/AFLplusplus/issues/1564) 💬 11 | [AFLplusplus/AFLplusplus](https://github.com/AFLplusplus/AFLplusplus) | 6.9k | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/AFLplusplus/AFLplusplus/blob/HEAD/CONTRIBUTING.md) |
 | [Refactor Exception Handling](https://github.com/wasm-micro-runtime/wasm-micro-runtime/issues/5233) | [wasm-micro-runtime/wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | 6.2k | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/wasm-micro-runtime/wasm-micro-runtime/blob/HEAD/CONTRIBUTING.md) |

@@ -1,10 +1,10 @@
 # Kotlin issues
 
-**189** open issues (53 labeled for beginners) across **73** active Kotlin projects.
+**193** open issues (55 labeled for beginners) across **75** active Kotlin projects.
 
 [Kotlin quickstart](../../languages/kotlin.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/kotlin.xml)
 
-> Updated automatically on **2026-12-05 15:08 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-06 00:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Warn if Data storage folder is not available](https://github.com/nextcloud/android/issues/4566) 💬 4 | [nextcloud/android](https://github.com/nextcloud/android) | 5.8k | 🟢 beginner | 2026-12-05 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/android/blob/HEAD/CONTRIBUTING.md) |
 | [Broken aspect ratio (wrong resolution)](https://github.com/andreknieriem/open-headunit/issues/1244) 💬 2 | [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) | 3.6k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/andreknieriem/open-headunit/blob/HEAD/CONTRIBUTING.md) |
+| [\[Documentation\]: We are searching a new Shizuku fork to recommend! (Read issue first)](https://github.com/kitsumed/ShizuCallRecorder/issues/155) 💬 9 | [kitsumed/ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder) | 2.3k | 🟡 help wanted | 2026-12-05 | 🤖 disclose AI use · [📘 guide](https://github.com/kitsumed/ShizuCallRecorder/blob/HEAD/CONTRIBUTING.md) |
+| [Arrow support for TZ TimeStamp Vectors](https://github.com/Kotlin/dataframe/issues/1257) 💬 1 | [Kotlin/dataframe](https://github.com/Kotlin/dataframe) | 1.1k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/Kotlin/dataframe/blob/HEAD/CONTRIBUTING.md) |
 | [Use caption to suggest depictions](https://github.com/commons-app/apps-android-commons/issues/5422) 💬 15 | [commons-app/apps-android-commons](https://github.com/commons-app/apps-android-commons) | 1.2k | 🟢 beginner | 2026-12-04 | [📘 guide](https://github.com/commons-app/apps-android-commons/blob/HEAD/CONTRIBUTING.md) |
-| [\[Documentation\]: We are searching a new Shizuku fork to recommend! (Read issue first)](https://github.com/kitsumed/ShizuCallRecorder/issues/155) 💬 7 | [kitsumed/ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder) | 2.3k | 🟡 help wanted | 2026-12-03 | 🤖 disclose AI use · [📘 guide](https://github.com/kitsumed/ShizuCallRecorder/blob/HEAD/CONTRIBUTING.md) |
 | [Support for HTML tags](https://github.com/mikepenz/multiplatform-markdown-renderer/issues/270) 💬 8 | [mikepenz/multiplatform-markdown-renderer](https://github.com/mikepenz/multiplatform-markdown-renderer) | 1.2k | 🟡 help wanted | 2026-12-03 |  |
 | [Passing the TestScope.coroutineContext to launchForTestingFromState/Start causes a crash](https://github.com/square/workflow-kotlin/issues/983) 💬 1 | [square/workflow-kotlin](https://github.com/square/workflow-kotlin) | 1.1k | 🟢 beginner | 2026-12-03 | ✍️ CLA · [📘 guide](https://github.com/square/workflow-kotlin/blob/HEAD/CONTRIBUTING.md) |
 | [Error image not displayed in Compose Wasm](https://github.com/coil-kt/coil/issues/2786) 💬 3 | [coil-kt/coil](https://github.com/coil-kt/coil) | 12k | 🟡 help wanted | 2026-12-02 |  |
@@ -32,7 +34,7 @@
 | [Broken Image Frame when switching orientation of paused video](https://github.com/mpv-android/mpv-android/issues/1201) 💬 14 | [mpv-android/mpv-android](https://github.com/mpv-android/mpv-android) | 3.8k | 🟡 help wanted | 2026-11-25 |  |
 | [Unable to use device's its own GPS](https://github.com/andreknieriem/open-headunit/issues/1333) 💬 1 | [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) | 3.6k | 🟡 help wanted | 2026-11-24 | [📘 guide](https://github.com/andreknieriem/open-headunit/blob/HEAD/CONTRIBUTING.md) |
 | [\[bug/core\] cache function auto test support](https://github.com/DUpdateSystem/UpgradeAll/issues/269) 💬 5 | [DUpdateSystem/UpgradeAll](https://github.com/DUpdateSystem/UpgradeAll) | 1.4k | 🟡 help wanted | 2026-11-24 |  |
-| [Touchscreen required](https://github.com/kododake/AABrowser/issues/171) 💬 5 | [kododake/AABrowser](https://github.com/kododake/AABrowser) | 802 | 🟡 help wanted | 2026-11-23 |  |
+| [Touchscreen required](https://github.com/kododake/AABrowser/issues/171) 💬 5 | [kododake/AABrowser](https://github.com/kododake/AABrowser) | 806 | 🟡 help wanted | 2026-11-23 |  |
 | [Migrate to WorkManager](https://github.com/Exodus-Privacy/exodus-android-app/issues/549) 💬 4 | [Exodus-Privacy/exodus-android-app](https://github.com/Exodus-Privacy/exodus-android-app) | 1.1k | 🟡 help wanted | 2026-11-22 |  |
 | [Support multiple PDF pages for maps](https://github.com/kylecorry31/Trail-Sense/issues/913) | [kylecorry31/Trail-Sense](https://github.com/kylecorry31/Trail-Sense) | 3.1k | 🟡 help wanted | 2026-11-21 | [📘 guide](https://github.com/kylecorry31/Trail-Sense/blob/HEAD/CONTRIBUTING.md) |
 | [Accessibility Gaps Throughout App - TalkBack Support Missing](https://github.com/thejaustin/ShizukuPlus/issues/41) 💬 4 | [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | 2k | 🟡 help wanted | 2026-11-21 | 🤖 disclose AI use · [📘 guide](https://github.com/thejaustin/ShizukuPlus/blob/HEAD/CONTRIBUTING.md) |
@@ -136,6 +138,7 @@
 | [HTTP4K Connect - Amazon IRSA Support](https://github.com/http4k/http4k/issues/1388) 💬 2 | [http4k/http4k](https://github.com/http4k/http4k) | 2.8k | 🟢 beginner | 2026-09-09 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/http4k/http4k/blob/HEAD/CONTRIBUTING.md) |
 | [Adjust CE Bomb for wide screen, add documentation](https://github.com/Fate-Grand-Automata/FGA/issues/998) 💬 33 | [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) | 2.5k | 🟡 help wanted | 2026-09-08 | [📘 guide](https://github.com/Fate-Grand-Automata/FGA/blob/HEAD/CONTRIBUTING.md) |
 | [Shuffle if ther's no effective buster card](https://github.com/Fate-Grand-Automata/FGA/issues/864) | [Fate-Grand-Automata/FGA](https://github.com/Fate-Grand-Automata/FGA) | 2.5k | 🟢 beginner | 2026-09-08 | [📘 guide](https://github.com/Fate-Grand-Automata/FGA/blob/HEAD/CONTRIBUTING.md) |
+| [Editing contact and then going back decrements Event dates by 1](https://github.com/you-apps/ConnectYou/issues/84) 💬 7 | [you-apps/ConnectYou](https://github.com/you-apps/ConnectYou) | 741 | 🟡 help wanted | 2026-09-08 |  |
 | [Native Debrid Integration Support](https://github.com/ProdigyV21/ARVIO/issues/198) 💬 3 | [ProdigyV21/ARVIO](https://github.com/ProdigyV21/ARVIO) | 915 | 🟡 help wanted | 2026-09-06 |  |
 | [应用崩溃 IllegalStateException](https://github.com/open-ani/animeko/issues/2328) 💬 2 | [open-ani/animeko](https://github.com/open-ani/animeko) | 22.3k | 🟡 help wanted | 2026-09-05 | [📘 guide](https://github.com/open-ani/animeko/blob/HEAD/CONTRIBUTING.md) |
 | [增加设置允许后台播放](https://github.com/open-ani/animeko/issues/59) 💬 5 | [open-ani/animeko](https://github.com/open-ani/animeko) | 22.3k | 🟡 help wanted | 2026-09-05 | [📘 guide](https://github.com/open-ani/animeko/blob/HEAD/CONTRIBUTING.md) |
@@ -181,7 +184,8 @@
 | ["On device" window does not change](https://github.com/nextcloud/android/issues/9538) 💬 3 | [nextcloud/android](https://github.com/nextcloud/android) | 5.8k | 🟢 beginner | 2026-08-01 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/nextcloud/android/blob/HEAD/CONTRIBUTING.md) |
 | [Indicator of email from how much time is synchronized](https://github.com/thunderbird/thunderbird-android/issues/8460) 💬 2 | [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) | 14.3k | 🟢 beginner | 2026-07-29 | 🤖 disclose AI use · [📘 guide](https://github.com/thunderbird/thunderbird-android/blob/HEAD/CONTRIBUTING.md) |
 | [Use account image for "K-9 Accounts" widget](https://github.com/thunderbird/thunderbird-android/issues/7906) 💬 1 | [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) | 14.3k | 🟢 beginner | 2026-07-29 | 🤖 disclose AI use · [📘 guide](https://github.com/thunderbird/thunderbird-android/blob/HEAD/CONTRIBUTING.md) |
-| [\[Serious Bug\] App crashes (SIGSEGV) when switching to a new video too quickly](https://github.com/mpvRex/REX-Player/issues/216) 💬 3 | [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) | 960 | 🟡 help wanted | 2026-07-26 | [📘 guide](https://github.com/mpvRex/REX-Player/blob/HEAD/CONTRIBUTING.md) |
+| [Automatic Backup's "max amount of backups" doesn't seem to be working](https://github.com/you-apps/ConnectYou/issues/92) 💬 8 | [you-apps/ConnectYou](https://github.com/you-apps/ConnectYou) | 741 | 🟡 help wanted | 2026-07-29 |  |
+| [\[Serious Bug\] App crashes (SIGSEGV) when switching to a new video too quickly](https://github.com/mpvRex/REX-Player/issues/216) 💬 3 | [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) | 961 | 🟡 help wanted | 2026-07-26 | [📘 guide](https://github.com/mpvRex/REX-Player/blob/HEAD/CONTRIBUTING.md) |
 | [Allow using a custom Hub with SentryTraced for Jetpack Compose](https://github.com/getsentry/sentry-java/issues/2668) 💬 7 | [getsentry/sentry-java](https://github.com/getsentry/sentry-java) | 1.4k | 🟢 beginner | 2026-07-24 | [📘 guide](https://github.com/getsentry/sentry-java/blob/HEAD/CONTRIBUTING.md) |
 | [How to activate adb write?](https://github.com/T31n/Geto/issues/372) | [T31n/Geto](https://github.com/T31n/Geto) | 1.4k | 🟡 help wanted | 2026-07-19 |  |
 | [Security blocker workaround](https://github.com/HeliBorg/HeliBoard/issues/2516) 💬 6 | [HeliBorg/HeliBoard](https://github.com/HeliBorg/HeliBoard) | 6.8k | 🟡 help wanted | 2026-07-17 | [📘 guide](https://github.com/HeliBorg/HeliBoard/blob/HEAD/CONTRIBUTING.md) |

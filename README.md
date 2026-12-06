@@ -25,11 +25,11 @@ New here? Start with the [beginner hub](https://tanbirramim.github.io/open-sourc
 ## Right now on the radar
 
 <!-- RADAR:STATS:START -->
-**3,231** open issues · **1,190** labeled for beginners · **1,102** active projects · updated 2026-12-05 15:08 UTC
+**3,275** open issues · **1,182** labeled for beginners · **1,105** active projects · updated 2026-12-06 00:07 UTC
 
-**Languages:** [C++](issues/by-language/cpp.md) (323) · [Rust](issues/by-language/rust.md) (289) · [Go](issues/by-language/go.md) (280) · [TypeScript](issues/by-language/typescript.md) (265) · [Java](issues/by-language/java.md) (240) · [Python](issues/by-language/python.md) (239) · [C#](issues/by-language/csharp.md) (238) · [Kotlin](issues/by-language/kotlin.md) (189) · [C](issues/by-language/c.md) (168) · [JavaScript](issues/by-language/javascript.md) (154) · [PHP](issues/by-language/php.md) (114) · [Swift](issues/by-language/swift.md) (102) · [all languages](issues/README.md#by-language)
+**Languages:** [C++](issues/by-language/cpp.md) (327) · [Rust](issues/by-language/rust.md) (279) · [Go](issues/by-language/go.md) (277) · [TypeScript](issues/by-language/typescript.md) (275) · [C#](issues/by-language/csharp.md) (272) · [Java](issues/by-language/java.md) (239) · [Python](issues/by-language/python.md) (236) · [Kotlin](issues/by-language/kotlin.md) (193) · [C](issues/by-language/c.md) (167) · [JavaScript](issues/by-language/javascript.md) (156) · [PHP](issues/by-language/php.md) (120) · [Swift](issues/by-language/swift.md) (102) · [all languages](issues/README.md#by-language)
 
-**Topics:** [Mobile and desktop apps](issues/by-topic/mobile.md) (581) · [Cloud, DevOps and infrastructure](issues/by-topic/cloud-devops.md) (443) · [AI and machine learning](issues/by-topic/ai-ml.md) (428) · [Developer tools](issues/by-topic/devtools.md) (381) · [Data and databases](issues/by-topic/data.md) (289) · [Security and privacy](issues/by-topic/security.md) (257) · [Web development](issues/by-topic/web.md) (246) · [Systems and embedded](issues/by-topic/systems.md) (202) · [Games and graphics](issues/by-topic/games-graphics.md) (178) · [Science and research](issues/by-topic/science.md) (79) · [Documentation and education](issues/by-topic/docs-education.md) (74) · [Finance and Web3](issues/by-topic/finance-web3.md) (41) · [Accessibility](issues/by-topic/accessibility.md) (10) · [Robotics](issues/by-topic/robotics.md) (8)
+**Topics:** [Mobile and desktop apps](issues/by-topic/mobile.md) (576) · [Cloud, DevOps and infrastructure](issues/by-topic/cloud-devops.md) (444) · [AI and machine learning](issues/by-topic/ai-ml.md) (418) · [Developer tools](issues/by-topic/devtools.md) (397) · [Data and databases](issues/by-topic/data.md) (287) · [Security and privacy](issues/by-topic/security.md) (254) · [Web development](issues/by-topic/web.md) (244) · [Games and graphics](issues/by-topic/games-graphics.md) (193) · [Systems and embedded](issues/by-topic/systems.md) (188) · [Science and research](issues/by-topic/science.md) (79) · [Documentation and education](issues/by-topic/docs-education.md) (76) · [Finance and Web3](issues/by-topic/finance-web3.md) (43) · [Accessibility](issues/by-topic/accessibility.md) (10) · [Robotics](issues/by-topic/robotics.md) (9)
 <!-- RADAR:STATS:END -->
 
 ## Using the website
@@ -286,6 +286,7 @@ Thank you to everyone who has made the radar better:
 - [@iyazici00](https://github.com/iyazici00): the channel language on every RSS feed ([#762](https://github.com/TanbirRamim/open-source-radar/pull/762))
 - [@rishav-raj-genx](https://github.com/rishav-raj-genx): native names for every guide language in the translation table ([#763](https://github.com/TanbirRamim/open-source-radar/pull/763))
 - [@aniketShukla1605](https://github.com/aniketShukla1605): tests for the weekly digest dry run and empty week ([#764](https://github.com/TanbirRamim/open-source-radar/pull/764))
+- [@Divyanshgupta2580](https://github.com/Divyanshgupta2580): the Docs chip on documentation issue cards ([#769](https://github.com/TanbirRamim/open-source-radar/pull/769))
 - [@MonarcH-22](https://github.com/MonarcH-22): documentation issue links on the beginner pages ([#770](https://github.com/TanbirRamim/open-source-radar/pull/770))
 
 Your name goes here with your first merged pull request. And if the radar helped you, please give it a star: it's the simplest way to help other newcomers find it.

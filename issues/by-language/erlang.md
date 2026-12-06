@@ -1,10 +1,10 @@
 # Erlang issues
 
-**23** open issues (0 labeled for beginners) across **2** active Erlang projects.
+**22** open issues (0 labeled for beginners) across **1** active Erlang projects.
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/erlang.xml)
 
-> Updated automatically on **2026-12-05 15:08 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-06 00:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,6 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Count invalid PROXY protocol headers separately in listener shutdown_count](https://github.com/emqx/emqx/issues/20335) | [emqx/emqx](https://github.com/emqx/emqx) | 17k | 🟡 help wanted | 2026-12-03 | ⚠️ AI restricted · [📘 guide](https://github.com/emqx/emqx/blob/HEAD/CONTRIBUTING.md) |
 | [A port opened with exit_status closes with epipe and never sends {exit_status, N} when a write finds its prog…](https://github.com/erlang/otp/issues/12233) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [SIGTERM sent to a port program's os_pid right after open_port/2 returns is silently discarded](https://github.com/erlang/otp/issues/12234) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [erlang:disconnect_node/1 blocks net_kernel, and every tick and connection with it, until the connection's con…](https://github.com/erlang/otp/issues/12266) | [erlang/otp](https://github.com/erlang/otp) | 12.4k | 🟡 help wanted | 2026-11-23 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

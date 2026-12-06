@@ -1,10 +1,10 @@
 # JavaScript issues
 
-**154** open issues (57 labeled for beginners) across **60** active JavaScript projects.
+**156** open issues (57 labeled for beginners) across **61** active JavaScript projects.
 
 [JavaScript quickstart](../../languages/javascript.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/javascript.xml)
 
-> Updated automatically on **2026-12-05 15:08 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-06 00:07 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -18,6 +18,9 @@
 | ['//modules.exports...' causes 'Unexpected reserved word 'await'.' in module with nested require/await](https://github.com/meteor/meteor/issues/13513) 💬 5 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-12-05 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
 | [After testing a package, trying to run your app produces a series of errors](https://github.com/meteor/meteor/issues/12874) 💬 6 | [meteor/meteor](https://github.com/meteor/meteor) | 44.8k | 🟡 help wanted | 2026-12-05 | ✍️ CLA · [📘 guide](https://github.com/meteor/meteor/blob/HEAD/CONTRIBUTING.md) |
 | [uni-app项目案例征集](https://github.com/dcloudio/uni-app/issues/6) 💬 149 | [dcloudio/uni-app](https://github.com/dcloudio/uni-app) | 41.7k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/dcloudio/uni-app/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Use Android Phone Camera as a USB Webcam in PhoneBox](https://github.com/ersinkoc/phonebox/issues/1324) 💬 2 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 12.4k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
+| [Allow preview on a specific device](https://github.com/ersinkoc/phonebox/issues/1320) 💬 2 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 12.4k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
+| [Full Android TV / Fire TV remote (D-pad) navigation & AOD exit support](https://github.com/ersinkoc/phonebox/issues/1321) 💬 1 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | 12.4k | 🟡 help wanted | 2026-12-05 | [📘 guide](https://github.com/ersinkoc/phonebox/blob/HEAD/CONTRIBUTING.md) |
 | [900px break point for mobile is too high](https://github.com/sandstorm-io/sandstorm/issues/2133) 💬 6 | [sandstorm-io/sandstorm](https://github.com/sandstorm-io/sandstorm) | 7.1k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/sandstorm-io/sandstorm/blob/HEAD/CONTRIBUTING.md) |
 | [\[FEATURE\] Histograms](https://github.com/chartjs/Chart.js/issues/3900) 💬 34 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | 67.9k | 🟡 help wanted | 2026-12-04 |  |
 | [Consider using stronger ACL on Environment files](https://github.com/usebruno/bruno/issues/2016) 💬 4 | [usebruno/bruno](https://github.com/usebruno/bruno) | 48.7k | 🟢 beginner | 2026-12-04 |  |
@@ -62,10 +65,9 @@
 | [Nested derivatives fail](https://github.com/josdejong/mathjs/issues/3528) 💬 4 | [josdejong/mathjs](https://github.com/josdejong/mathjs) | 15.1k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/josdejong/mathjs/blob/HEAD/CONTRIBUTING.md) |
 | [Add react-virtual support](https://github.com/downshift-js/downshift/issues/1654) 💬 3 | [downshift-js/downshift](https://github.com/downshift-js/downshift) | 12.3k | 🟡 help wanted | 2026-11-02 | [📘 guide](https://github.com/downshift-js/downshift/blob/HEAD/CONTRIBUTING.md) |
 | [🇪🇸 Spanish (es) UI translation](https://github.com/jason5ng32/MyIP/issues/420) 💬 1 | [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP) | 12.5k | 🟢 beginner | 2026-11-01 | [📘 guide](https://github.com/jason5ng32/MyIP/blob/HEAD/CONTRIBUTING.md) |
-| [Limitation: Windows ARM64: Extend fails – Virtual Display Driver rejected by Code Integrity (0x800B0109)](https://github.com/InukaAsith/TwinDesk/issues/14) 💬 2 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 5.7k | 🟡 help wanted | 2026-11-01 | [📘 guide](https://github.com/InukaAsith/TwinDesk/blob/HEAD/CONTRIBUTING.md) |
+| [Limitation: Windows ARM64: Extend fails – Virtual Display Driver rejected by Code Integrity (0x800B0109)](https://github.com/InukaAsith/TwinDesk/issues/14) 💬 2 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | 5.8k | 🟡 help wanted | 2026-11-01 | [📘 guide](https://github.com/InukaAsith/TwinDesk/blob/HEAD/CONTRIBUTING.md) |
 | [\[ACTION\]](https://github.com/PipedreamHQ/pipedream/issues/22372) | [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) | 11.8k | 🟢 beginner | 2026-10-29 | [📘 guide](https://github.com/PipedreamHQ/pipedream/blob/HEAD/CONTRIBUTING.md) |
 | [\[jsx-no-literals\] elementOverrides crashes on let without initializer](https://github.com/jsx-eslint/eslint-plugin-react/issues/4051) 💬 2 | [jsx-eslint/eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) | 9.3k | 🟡 help wanted | 2026-10-29 | [📘 guide](https://github.com/jsx-eslint/eslint-plugin-react/blob/HEAD/CONTRIBUTING.md) |
-| [Parse results in multiple objects with the same key instead of one.](https://github.com/ljharb/qs/issues/241) | [ljharb/qs](https://github.com/ljharb/qs) | 9k | 🟡 help wanted | 2026-10-28 |  |
 | [Decoder function not being called](https://github.com/ljharb/qs/issues/284) 💬 3 | [ljharb/qs](https://github.com/ljharb/qs) | 9k | 🟡 help wanted | 2026-10-28 |  |
 | [\[Feature\] 开放桌宠层（状态 / 动画 / 触发器）给第三方，让开发者能做出行为不同的桌宠](https://github.com/rullerzhou-afk/clawd-on-desk/issues/1019) 💬 5 | [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | 6.9k | 🟡 help wanted | 2026-10-28 | [📘 guide](https://github.com/rullerzhou-afk/clawd-on-desk/blob/HEAD/CONTRIBUTING.md) |
 | [Integration: Microsoft Login / MS Graph API](https://github.com/sahat/hackathon-starter/issues/1357) 💬 2 | [sahat/hackathon-starter](https://github.com/sahat/hackathon-starter) | 35.3k | 🟡 help wanted | 2026-10-26 |  |
