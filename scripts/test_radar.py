@@ -3366,8 +3366,40 @@ class BeginnerAgeHintTests(unittest.TestCase):
 
             page = (Path(tmp) / "site" / "beginner" / "python" / "index.html").read_text(encoding="utf-8")
 
-        self.assertIn("1 documentation issues", page)
+        self.assertIn("1 documentation issue</a>", page)
         self.assertIn("language=python&amp;signal=docs", page)
+
+    def test_docs_label_matching_follows_pick_js(self):
+        for label in ("documentation", "docs", "Docs", "kind/documentation", "type: docs", "area/doc"):
+            self.assertTrue(radar._is_docs_issue({"labels": [label]}), label)
+        for label in ("docker", "docstring", "good first issue", "dockerfile"):
+            self.assertFalse(radar._is_docs_issue({"labels": [label]}), label)
+        self.assertFalse(radar._is_docs_issue({}))
+
+    def _page(self, labels_per_issue, live_params):
+        issues = [
+            {
+                "repo": f"a/b{i}",
+                "level": "beginner",
+                "created": "2026-11-20",
+                "title": f"Issue {i}",
+                "url": f"https://github.com/a/b/issues/{i}",
+                "labels": labels,
+            }
+            for i, labels in enumerate(labels_per_issue)
+        ]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar._write_beginner_page("beginner/go/", "Go", issues, live_params, None, self.GENERATED_AT)
+            return (Path(tmp) / "site" / "beginner" / "go" / "index.html").read_text(encoding="utf-8")
+
+    def test_documentation_link_plural_and_absent(self):
+        page = self._page([["docs"], ["kind/documentation"], ["docker"]], {"language": "go"})
+        self.assertIn("2 documentation issues</a>", page)
+        page = self._page([["docker"], ["docstring"]], {"language": "go"})
+        self.assertNotIn("signal=docs", page)
+        # No live filter for the page (GSoC style): no docs link either.
+        page = self._page([["docs"]], {})
+        self.assertNotIn("documentation issue", page)
 
 
 class BeginnerHubTests(unittest.TestCase):
